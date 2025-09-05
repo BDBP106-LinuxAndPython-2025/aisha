@@ -1,0 +1,39 @@
+sort -k1 -n pig_weight.csv > c1
+ibab@IBAB-MScBDB01-Comp21:~/IA-1_Practicals_MOCK$ cat c1
+Feed1   Feed2 Feed3  Feed 4
+57.1    67.7    102.2   84.7
+58.7    66.3    97.5    85.8
+60.8    68.3    102.6   87.9
+61.8    69.9    98.9    90.3
+65      74      100.5   83.2
+
+ibab@IBAB-MScBDB01-Comp21:~/IA-1_Practicals_MOCK$ sort -k2 -n pig_weight.csv > c2
+ibab@IBAB-MScBDB01-Comp21:~/IA-1_Practicals_MOCK$ cat c2
+Feed1	Feed2 Feed3  Feed 4
+58.7	66.3	97.5	85.8
+57.1	67.7	102.2	84.7
+60.8	68.3	102.6	87.9
+61.8	69.9	98.9	90.3
+65	74	100.5	83.2
+ibab@IBAB-MScBDB01-Comp21:~/IA-1_Practicals_MOCK$ sort -k3 -n pig_weight.csv > c3
+ cat c3
+Feed1	Feed2 Feed3  Feed 4
+58.7	66.3	97.5	85.8
+61.8	69.9	98.9	90.3
+65	74	100.5	83.2
+57.1	67.7	102.2	84.7
+60.8	68.3	102.6	87.9
+sort -k4 -n pig_weight.csv > c4
+ibab@IBAB-MScBDB01-Comp21:~/IA-1_Practicals_MOCK$ cat c4
+Feed1   Feed2 Feed3  Feed 4
+65      74      100.5   83.2
+57.1    67.7    102.2   84.7
+58.7    66.3    97.5    85.8
+60.8    68.3    102.6   87.9
+61.8    69.9    98.9    90.3
+57.1    67.7    102.2   84.7
+58.7    66.3    97.5    85.8
+60.8    68.3    102.6   87.9
+61.8    69.9    98.9    90.3
+65      74      100.5   83.2
+
