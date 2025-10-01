@@ -1,0 +1,5 @@
+n=int(input("enter number"))
+binary=(bin(n))
+print(binary)
+o=binary.count('1')
+print("number of ones: ", o)
