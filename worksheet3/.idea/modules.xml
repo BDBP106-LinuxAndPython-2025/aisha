@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../Lab16/.idea/Lab16.iml" filepath="$PROJECT_DIR$/../Lab16/.idea/Lab16.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../lab 18/.idea/lab 18.iml" filepath="$PROJECT_DIR$/../lab 18/.idea/lab 18.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../lab17/.idea/lab17.iml" filepath="$PROJECT_DIR$/../lab17/.idea/lab17.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../list comprehension/.idea/list comprehension.iml" filepath="$PROJECT_DIR$/../list comprehension/.idea/list comprehension.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/worksheet3.iml" filepath="$PROJECT_DIR$/.idea/worksheet3.iml" />
+    </modules>
+  </component>
+</project>
