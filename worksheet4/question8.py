@@ -1,0 +1,2 @@
+#It's usually not a good idea to read a whole file all at once, especially if it's really big, it can slow things down and use a lot of memory.
+# A better way is to read it line by line using var1.readline().
